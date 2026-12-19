@@ -1,41 +1,45 @@
 ---
 # An instance of the Pages widget.
 # Documentation: https://wowchemy.com/docs/page-builder/
-widget: pages
+widget: pages 
 
 # This file represents a page section.
 headless: true
 
 # Order that this section appears on the page.
-weight: 40
-#private: true
-title: 'Research Summaries'
-subtitle:
-active: false
+weight: 25 
+
+title: Science and Software
+#subtitle: 
+
 content:
-  # Page type to display. E.g. post, event, publication...
-  page_type: post
+  # Page type to display. E.g. post, talk, publication...
+  page_type: science 
   # Choose how many pages you would like to display (0 = all pages)
   count: 5
   # Filter on criteria
   filters:
-    author: ''
-    category: ''
-    tag: ''
+    author: ""
+    category: ""
+    tag: ""
     exclude_featured: false
     exclude_future: false
     exclude_past: false
-    publication_type: ''
+    publication_type: ""
   # Choose how many pages you would like to offset by
-  offset: 1
+  offset: 0
   # Page order: descending (desc) or ascending (asc) date.
   order: desc
 
 design:
+  background:
   # Choose a view for the listings:
   #   1 = List
   #   2 = Compact
   #   3 = Card
   #   4 = Citation (publication only)
   view: 2
+
+
 ---
+
