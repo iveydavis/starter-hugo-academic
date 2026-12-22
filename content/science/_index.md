@@ -1,5 +1,5 @@
 ---
-title: Science and software
+title: Science, software, and academic service
 
 # View.
 #   1 = List
@@ -11,4 +11,5 @@ view: 2
 header:
   caption: ""
   image: ""
+show_date: false
 ---

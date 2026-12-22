@@ -7,9 +7,9 @@ widget: pages
 headless: true
 
 # Order that this section appears on the page.
-weight: 25 
+weight: 15
 
-title: Science and Software
+title: Science, software, and academic service
 #subtitle: 
 
 content:

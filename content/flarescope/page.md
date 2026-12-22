@@ -29,4 +29,4 @@ Flarescope conducted more than 450 hours on sky with the OVRO-LWA (around 1000 h
 
 ![screen reader text](flarescope_ovro.png)
 
-The lack of contemporaneous radio detection when solar scaling laws predicted an undoubted radio detection prompted me to do more analysis on the limitations of the plasma instability in active stellar coronae. You can read more about that [here](https://scixplorer.org/abs/2026A%26A...714A.401D/abstract).
+The lack of contemporaneous radio detection when solar scaling laws predicted otherwise prompted me to do more analysis on the limitations of the plasma instability in active stellar coronae. You can read more about that [here](https://scixplorer.org/abs/2026A%26A...714A.401D/abstract).

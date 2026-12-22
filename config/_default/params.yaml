@@ -12,7 +12,11 @@ appearance:
   font_size: L
 
 # SEO
-
+content:
+  math:
+    enable: true
+  toc:
+    enable: true
 marketing:
   seo:
     site_type: Person
@@ -66,7 +70,9 @@ features:
       - r
       - latex
   math:
-    enable: false
+    enable: true
+  toc:
+    enable: true
   privacy_pack:
     enable: false
   repository:

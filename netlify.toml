@@ -19,3 +19,8 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+    
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 6
+ordered = false

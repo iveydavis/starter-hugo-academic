@@ -6,10 +6,11 @@ summary: Instrumentation is always growing and evolving! I've made major contrib
 weight: 50
 draft: false
 featured: true
+show_date: false
 tags:
 - Science
 categories:
-- Service, Science
+- Science
 ---
 
 
